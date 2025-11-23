@@ -1,0 +1,198 @@
+{
+  "mission_info": {
+    "name": "Monitoreo Campo Norte - Semana 45",
+    "area": "Campo Norte (25 hectáreas)",
+    "crop_type": "Maíz",
+    "start_time": "2025-10-27T14:07:51.970827",
+    "waypoints": 5,
+    "altitude": 50.0
+  },
+  "summary": {
+    "total_analyses": 5,
+    "date_range": {
+      "start": "2025-10-27T14:07:51.970867",
+      "end": "2025-10-27T14:07:55.171303"
+    },
+    "average_metrics": {
+      "crop_health_index": 1.7240000000000002,
+      "moisture_index": 0.584,
+      "biomass_density": 11.76
+    }
+  },
+  "detailed_results": [
+    {
+      "timestamp": "2025-10-27T14:07:51.970867",
+      "metrics": {
+        "crop_health_index": 1.85,
+        "moisture_index": 0.65,
+        "infrastructure_density": 0.0,
+        "biomass_density": 11.7,
+        "soil_exposure": 39.0
+      },
+      "gps": {
+        "lat": 4.60971,
+        "lon": -74.08175,
+        "alt": 50.0
+      },
+      "statistics": {
+        "crop": {
+          "pixels": 150000,
+          "percentage": 48.8
+        },
+        "soil": {
+          "pixels": 120000,
+          "percentage": 39.0
+        },
+        "biomass": {
+          "pixels": 36000,
+          "percentage": 11.7
+        },
+        "water": {
+          "pixels": 2000,
+          "percentage": 0.6
+        }
+      }
+    },
+    {
+      "timestamp": "2025-10-27T14:07:52.770958",
+      "metrics": {
+        "crop_health_index": 1.72,
+        "moisture_index": 0.58,
+        "infrastructure_density": 0.0,
+        "biomass_density": 12.3,
+        "soil_exposure": 40.6
+      },
+      "gps": {
+        "lat": 4.60981,
+        "lon": -74.08185,
+        "alt": 50.0
+      },
+      "statistics": {
+        "crop": {
+          "pixels": 145000,
+          "percentage": 47.1
+        },
+        "soil": {
+          "pixels": 125000,
+          "percentage": 40.6
+        },
+        "biomass": {
+          "pixels": 38000,
+          "percentage": 12.3
+        },
+        "water": {
+          "pixels": 1000,
+          "percentage": 0.3
+        }
+      }
+    },
+    {
+      "timestamp": "2025-10-27T14:07:53.571086",
+      "metrics": {
+        "crop_health_index": 1.45,
+        "moisture_index": 0.72,
+        "infrastructure_density": 0.0,
+        "biomass_density": 10.4,
+        "soil_exposure": 42.2
+      },
+      "gps": {
+        "lat": 4.60991,
+        "lon": -74.08195,
+        "alt": 50.0
+      },
+      "statistics": {
+        "crop": {
+          "pixels": 140000,
+          "percentage": 45.5
+        },
+        "soil": {
+          "pixels": 130000,
+          "percentage": 42.2
+        },
+        "biomass": {
+          "pixels": 32000,
+          "percentage": 10.4
+        },
+        "water": {
+          "pixels": 8000,
+          "percentage": 2.6
+        }
+      }
+    },
+    {
+      "timestamp": "2025-10-27T14:07:54.371195",
+      "metrics": {
+        "crop_health_index": 1.92,
+        "moisture_index": 0.45,
+        "infrastructure_density": 0.0,
+        "biomass_density": 13.0,
+        "soil_exposure": 37.4
+      },
+      "gps": {
+        "lat": 4.61001,
+        "lon": -74.08205,
+        "alt": 50.0
+      },
+      "statistics": {
+        "crop": {
+          "pixels": 155000,
+          "percentage": 50.3
+        },
+        "soil": {
+          "pixels": 115000,
+          "percentage": 37.4
+        },
+        "biomass": {
+          "pixels": 40000,
+          "percentage": 13.0
+        },
+        "water": {
+          "pixels": 500,
+          "percentage": 0.2
+        }
+      }
+    },
+    {
+      "timestamp": "2025-10-27T14:07:55.171303",
+      "metrics": {
+        "crop_health_index": 1.68,
+        "moisture_index": 0.52,
+        "infrastructure_density": 0.0,
+        "biomass_density": 11.4,
+        "soil_exposure": 39.6
+      },
+      "gps": {
+        "lat": 4.61011,
+        "lon": -74.08215,
+        "alt": 50.0
+      },
+      "statistics": {
+        "crop": {
+          "pixels": 148000,
+          "percentage": 48.1
+        },
+        "soil": {
+          "pixels": 122000,
+          "percentage": 39.6
+        },
+        "biomass": {
+          "pixels": 35000,
+          "percentage": 11.4
+        },
+        "water": {
+          "pixels": 3000,
+          "percentage": 1.0
+        }
+      }
+    }
+  ],
+  "alerts": [
+    "🌾 5 zonas con baja densidad de biomasa"
+  ],
+  "recommendations": [
+    "✅ Condiciones óptimas - mantener prácticas actuales",
+    "📊 Generar reporte semanal de evolución",
+    "🗺️ Actualizar mapas de rendimiento por zona"
+  ],
+  "gps_track": []
+}
